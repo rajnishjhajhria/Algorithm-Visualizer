@@ -6,7 +6,7 @@ from ui.widgets.grid_widget import GridWidget
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Algorithm Visualizer (DAA + AI)")
+        self.setWindowTitle("Algorithm Visualizer")
         self.resize(1200, 800)
 
         tabs = QTabWidget()
